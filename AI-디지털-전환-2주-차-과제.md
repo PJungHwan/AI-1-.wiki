@@ -121,6 +121,9 @@ Gemini - AI가 인간다운 삶에 몰입하는 시대를 이야기로 만들어
 
 #4. 멀티 모달 (이야기 분석)
 
+<img width="259" height="194" alt="image" src="https://github.com/user-attachments/assets/3fbbf2d4-30b7-4f5d-8cdd-ef5739ea5994" />
+
+
 Gemini
 
  제공해주신 이미지는 애니메이션 **'짱구는 못말려'**의 주인공 짱구가 아주 행복하게 음식을 먹고 있는 장면입니다.
