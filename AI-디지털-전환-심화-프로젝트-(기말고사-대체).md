@@ -8,7 +8,7 @@ https://suno.com/s/fbFRHxJCKsB0Q1WG (suno)
 
 https://github.com/user-attachments/assets/ec9cd0ab-fcfd-4e20-b4b0-50cef739aa80 (Runway ML)
 
-# 시연 이미지(+코드)
+# 시연 이미지(+구현 코드)
 
 <img width="1018" height="645" alt="시연 이미지1" src="https://github.com/user-attachments/assets/399d3760-4814-48e6-8675-b1b85ddca4be" />
 
