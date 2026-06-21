@@ -31,7 +31,7 @@ https://github.com/user-attachments/assets/ec9cd0ab-fcfd-4e20-b4b0-50cef739aa80 
 
 이 데모는 발표 자료 속 6단계 파이프라인 중 **① 팀원 정보 입력 → ② AI 분석 → ③ 역할 추천 → ⑥ 기여도 분석** 단계를 실제로 동작하는 웹 데모로 구현한 버전입니다.
 
-## ✨ 주요 기능
+## 주요 기능
 
 | 기능 | 설명 |
 |---|---|
@@ -45,7 +45,7 @@ https://github.com/user-attachments/assets/ec9cd0ab-fcfd-4e20-b4b0-50cef739aa80 
 > GitHub Pages로 배포한 링크를 여기에 추가하세요. 예:
 > `https://[username].github.io/[저장소이름]/`
 
-## 🧠 사용한 프롬프트 엔지니어링 기법
+## 사용한 프롬프트 엔지니어링 기법
 
 - **Role Prompting**: "너는 팀 프로젝트를 코칭하는 전문가야"로 AI에게 전문가 역할 부여
 - **Chain-of-Thought**: ① 팀원 강점 파악 → ② 필요 역할 도출 → ③ 매칭 → ④ 기여도 산정 순으로 단계별 추론 유도
