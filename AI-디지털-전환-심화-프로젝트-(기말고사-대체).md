@@ -10,9 +10,11 @@ https://github.com/user-attachments/assets/ec9cd0ab-fcfd-4e20-b4b0-50cef739aa80 
 
 # 시연 이미지(+코드)
 
-<img width="3667" height="2322" alt="01-input" src="https://github.com/user-attachments/assets/48d94408-f2b5-445a-aa93-c68e869c4370" />
-<img width="3667" height="2322" alt="02-analyzing" src="https://github.com/user-attachments/assets/4a1ed1bc-ed23-4c22-8c81-472a0eb7ea21" />
-<img width="3667" height="2322" alt="03-result" src="https://github.com/user-attachments/assets/9e5312d8-4f99-49b5-85a7-f2aa1a36d28d" />
+<img width="1018" height="645" alt="시연 이미지1" src="https://github.com/user-attachments/assets/399d3760-4814-48e6-8675-b1b85ddca4be" />
+
+<img width="1020" height="639" alt="시연 이미지2" src="https://github.com/user-attachments/assets/3c7bc939-19e4-4db6-86be-65d071b754a0" />
+
+<img width="1018" height="645" alt="시연 이미지3" src="https://github.com/user-attachments/assets/9add21c8-3536-49a5-a9f3-4d7a255b2944" />
 
 # 구현 코드
 
